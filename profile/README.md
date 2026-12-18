@@ -26,11 +26,11 @@
 | 项目 | 一句话 | 技术栈 |
 |---|---|---|
 | **[VineHub](https://github.com/VineTurtleStudio/VineHub)** | 文件类工具的统一主面板：单窗口 + iframe 面板 + sidecar 插件 | Tauri 2 + React |
-| **[VinePalmaPet](https://github.com/VineTurtleStudio/VinePalmaPet)** | 2D 桌面宠物：帧动画、像素级点击穿透、沙箱插件 | Tauri 2 + React |
-| **[VinePalmaLeaf](https://github.com/VineTurtleStudio/VinePalmaLeaf)** | 本地优先的电子书阅读器（EPUB / PDF / TXT） | Tauri 2 + React |
-| **[VinePalmaFlow](https://github.com/VineTurtleStudio/VinePalmaFlow)** | 项目管理：数据是 Markdown / YAML，局域网加密配对同步 | Tauri 2 + React |
-| **[VinePalmaUninstaller](https://github.com/VineTurtleStudio/VinePalmaUninstaller)** | Linux 应用卸载与残留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
-| **[VinePalma-Player](https://github.com/VineTurtleStudio/VinePalma-Player)** | 基于 FFmpeg 的桌面媒体播放器 | Tauri 2 + Rust |
+| **[VinePet](https://github.com/VineTurtleStudio/VinePet)** | 2D 桌面宠物：帧动画、像素级点击穿透、沙箱插件 | Tauri 2 + React |
+| **[VineReader](https://github.com/VineTurtleStudio/VineReader)** | 本地优先的电子书阅读器（EPUB / PDF / TXT） | Tauri 2 + React |
+| **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 项目管理：数据是 Markdown / YAML，局域网加密配对同步 | Tauri 2 + React |
+| **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 应用卸载与残留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
+| **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基于 FFmpeg 的桌面媒体播放器 | Tauri 2 + Rust |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本机自建 QQ 机器人框架（NapCatQQ + Node.js，内置防风控） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官网（纯静态，无构建步骤） | HTML / CSS / JS |
 
@@ -53,11 +53,11 @@
 | 專案 | 一句話 | 技術棧 |
 |---|---|---|
 | **[VineHub](https://github.com/VineTurtleStudio/VineHub)** | 檔案類工具的統一面板：單視窗 + iframe 面板 + sidecar 外掛 | Tauri 2 + React |
-| **[VinePalmaPet](https://github.com/VineTurtleStudio/VinePalmaPet)** | 2D 桌面寵物：幀動畫、像素級點擊穿透、沙箱外掛 | Tauri 2 + React |
-| **[VinePalmaLeaf](https://github.com/VineTurtleStudio/VinePalmaLeaf)** | 本地優先的電子書閱讀器（EPUB / PDF / TXT） | Tauri 2 + React |
-| **[VinePalmaFlow](https://github.com/VineTurtleStudio/VinePalmaFlow)** | 專案管理：資料是 Markdown / YAML，區域網路加密配對同步 | Tauri 2 + React |
-| **[VinePalmaUninstaller](https://github.com/VineTurtleStudio/VinePalmaUninstaller)** | Linux 軟體卸載與殘留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
-| **[VinePalma-Player](https://github.com/VineTurtleStudio/VinePalma-Player)** | 基於 FFmpeg 的桌面媒體播放器 | Tauri 2 + Rust |
+| **[VinePet](https://github.com/VineTurtleStudio/VinePet)** | 2D 桌面寵物：幀動畫、像素級點擊穿透、沙箱外掛 | Tauri 2 + React |
+| **[VineReader](https://github.com/VineTurtleStudio/VineReader)** | 本地優先的電子書閱讀器（EPUB / PDF / TXT） | Tauri 2 + React |
+| **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 專案管理：資料是 Markdown / YAML，區域網路加密配對同步 | Tauri 2 + React |
+| **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 軟體卸載與殘留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
+| **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基於 FFmpeg 的桌面媒體播放器 | Tauri 2 + Rust |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本機自建 QQ 機器人框架（NapCatQQ + Node.js，內建防風控） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官網（純靜態，無建置步驟） | HTML / CSS / JS |
 
@@ -80,11 +80,11 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | Project | What it is | Stack |
 |---|---|---|
 | **[VineHub](https://github.com/VineTurtleStudio/VineHub)** | host panel for the file tools: single window, iframe panels, sidecar plugins | Tauri 2 + React |
-| **[VinePalmaPet](https://github.com/VineTurtleStudio/VinePalmaPet)** | 2D desktop pet: frame animation, pixel-level click-through, sandboxed plugins | Tauri 2 + React |
-| **[VinePalmaLeaf](https://github.com/VineTurtleStudio/VinePalmaLeaf)** | local-first ebook reader (EPUB / PDF / TXT) | Tauri 2 + React |
-| **[VinePalmaFlow](https://github.com/VineTurtleStudio/VinePalmaFlow)** | project management on Markdown / YAML with encrypted LAN pairing and sync | Tauri 2 + React |
-| **[VinePalmaUninstaller](https://github.com/VineTurtleStudio/VinePalmaUninstaller)** | Linux uninstaller and leftover cleanup (apt / flatpak / snap / appimage / docker) | Tauri 2 + Rust |
-| **[VinePalma-Player](https://github.com/VineTurtleStudio/VinePalma-Player)** | FFmpeg-based desktop media player | Tauri 2 + Rust |
+| **[VinePet](https://github.com/VineTurtleStudio/VinePet)** | 2D desktop pet: frame animation, pixel-level click-through, sandboxed plugins | Tauri 2 + React |
+| **[VineReader](https://github.com/VineTurtleStudio/VineReader)** | local-first ebook reader (EPUB / PDF / TXT) | Tauri 2 + React |
+| **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | project management on Markdown / YAML with encrypted LAN pairing and sync | Tauri 2 + React |
+| **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux uninstaller and leftover cleanup (apt / flatpak / snap / appimage / docker) | Tauri 2 + Rust |
+| **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg-based desktop media player | Tauri 2 + Rust |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | self-hosted QQ bot framework (NapCatQQ + Node.js, built-in anti-risk-control) | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | studio website (plain static, no build step) | HTML / CSS / JS |
 
@@ -107,11 +107,11 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | プロジェクト | 内容 | スタック |
 |---|---|---|
 | **[VineHub](https://github.com/VineTurtleStudio/VineHub)** | ファイル系ツールの統合パネル（単一ウィンドウ + iframe + sidecar プラグイン） | Tauri 2 + React |
-| **[VinePalmaPet](https://github.com/VineTurtleStudio/VinePalmaPet)** | 2D デスクトップペット：フレームアニメ、ピクセル単位のクリック透過、サンドボックス | Tauri 2 + React |
-| **[VinePalmaLeaf](https://github.com/VineTurtleStudio/VinePalmaLeaf)** | ローカルファーストの電子書籍リーダー（EPUB / PDF / TXT） | Tauri 2 + React |
-| **[VinePalmaFlow](https://github.com/VineTurtleStudio/VinePalmaFlow)** | Markdown / YAML ベースのプロジェクト管理、LAN 暗号化ペアリング同期 | Tauri 2 + React |
-| **[VinePalmaUninstaller](https://github.com/VineTurtleStudio/VinePalmaUninstaller)** | Linux のアンインストーラと残骸削除（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
-| **[VinePalma-Player](https://github.com/VineTurtleStudio/VinePalma-Player)** | FFmpeg ベースのデスクトップメディアプレイヤー | Tauri 2 + Rust |
+| **[VinePet](https://github.com/VineTurtleStudio/VinePet)** | 2D デスクトップペット：フレームアニメ、ピクセル単位のクリック透過、サンドボックス | Tauri 2 + React |
+| **[VineReader](https://github.com/VineTurtleStudio/VineReader)** | ローカルファーストの電子書籍リーダー（EPUB / PDF / TXT） | Tauri 2 + React |
+| **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | Markdown / YAML ベースのプロジェクト管理、LAN 暗号化ペアリング同期 | Tauri 2 + React |
+| **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux のアンインストーラと残骸削除（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
+| **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg ベースのデスクトップメディアプレイヤー | Tauri 2 + Rust |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | セルフホスト QQ ボットフレームワーク（NapCatQQ + Node.js、リスク対策内蔵） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | スタジオ公式サイト（静的のみ、ビルド不要） | HTML / CSS / JS |
 
