@@ -31,6 +31,10 @@
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 项目管理：数据是 Markdown / YAML，局域网加密配对同步 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 应用卸载与残留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基于 FFmpeg 的桌面媒体播放器 | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | 本机常驻服务统一托管：Minecraft 服务器启停、终端、备份与多隧道穿透 | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | 自托管的设备状态总览台：监控、历史曲线、服务探测与告警 | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列产品介绍与下载入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 扫描件 / PDF / CBZ 逐页转图与自动扶正，为 OCR 准备页图 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本机自建 QQ 机器人框架（NapCatQQ + Node.js，内置防风控） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官网（纯静态，无构建步骤） | HTML / CSS / JS |
 
@@ -58,6 +62,10 @@
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | 專案管理：資料是 Markdown / YAML，區域網路加密配對同步 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux 軟體卸載與殘留清理（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | 基於 FFmpeg 的桌面媒體播放器 | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | 本機常駐服務統一託管：Minecraft 伺服器啟停、終端、備份與多隧道穿透 | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | 自託管的裝置狀態總覽台：監控、歷史曲線、服務探測與告警 | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列產品介紹與下載入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 掃描件 / PDF / CBZ 逐頁轉圖與自動扶正，為 OCR 準備頁圖 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本機自建 QQ 機器人框架（NapCatQQ + Node.js，內建防風控） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官網（純靜態，無建置步驟） | HTML / CSS / JS |
 
@@ -85,6 +93,10 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | project management on Markdown / YAML with encrypted LAN pairing and sync | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux uninstaller and leftover cleanup (apt / flatpak / snap / appimage / docker) | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg-based desktop media player | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | host for local long-running services: Minecraft server lifecycle, terminal, backups and tunnel orchestration | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | self-hosted device dashboard: metrics, history charts, service probes and alerts | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine product site and download entry (vine.grapeleafi.top) | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | page-by-page image conversion and deskew for scanned PDF / CBZ, preparing clean pages for OCR | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | self-hosted QQ bot framework (NapCatQQ + Node.js, built-in anti-risk-control) | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | studio website (plain static, no build step) | HTML / CSS / JS |
 
@@ -112,6 +124,10 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineFlow](https://github.com/VineTurtleStudio/VineFlow)** | Markdown / YAML ベースのプロジェクト管理、LAN 暗号化ペアリング同期 | Tauri 2 + React |
 | **[VineUninstaller](https://github.com/VineTurtleStudio/VineUninstaller)** | Linux のアンインストーラと残骸削除（apt / flatpak / snap / appimage / docker） | Tauri 2 + Rust |
 | **[VinePlayer](https://github.com/VineTurtleStudio/VinePlayer)** | FFmpeg ベースのデスクトップメディアプレイヤー | Tauri 2 + Rust |
+| **[VineNode](https://github.com/VineTurtleStudio/VineNode)** | 常駐サービスの統合ホスト：Minecraft サーバーの起動・停止、ターミナル、バックアップ、トンネル | Rust + Tauri 2 |
+| **[VineDeck](https://github.com/VineTurtleStudio/VineDeck)** | セルフホストのデバイス監視ダッシュボード：メトリクス、履歴、死活監視、アラート | Go |
+| **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine シリーズの紹介とダウンロードページ（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
+| **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | スキャン PDF / CBZ のページ画像変換と傾き補正、OCR 向けの前処理 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | セルフホスト QQ ボットフレームワーク（NapCatQQ + Node.js、リスク対策内蔵） | Node.js |
 | **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | スタジオ公式サイト（静的のみ、ビルド不要） | HTML / CSS / JS |
 
