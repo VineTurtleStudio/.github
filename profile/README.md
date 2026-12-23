@@ -36,7 +36,7 @@
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列产品介绍与下载入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 扫描件 / PDF / CBZ 逐页转图与自动扶正，为 OCR 准备页图 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本机自建 QQ 机器人框架（NapCatQQ + Node.js，内置防风控） | Node.js |
-| **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官网（纯静态，无构建步骤） | HTML / CSS / JS |
+| **[藤栖龟舍官网](https://github.com/VineTurtle/VineTurtle.github.io)** | 工作室官网 grapeleafi.top（纯静态，无构建步骤） | HTML / CSS / JS |
 
 > 成员的早期个人项目与实验性代码仍在各自的个人账号下，例如 [@VineTurtle](https://github.com/VineTurtle)。
 
@@ -67,7 +67,7 @@
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列產品介紹與下載入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 掃描件 / PDF / CBZ 逐頁轉圖與自動扶正，為 OCR 準備頁圖 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本機自建 QQ 機器人框架（NapCatQQ + Node.js，內建防風控） | Node.js |
-| **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | 工作室官網（純靜態，無建置步驟） | HTML / CSS / JS |
+| **[藤棲龜舍官網](https://github.com/VineTurtle/VineTurtle.github.io)** | 工作室官網 grapeleafi.top（純靜態，無建置步驟） | HTML / CSS / JS |
 
 > 成員的早期個人專案與實驗性程式碼仍在各自的個人帳號下，例如 [@VineTurtle](https://github.com/VineTurtle)。
 
@@ -98,7 +98,7 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine product site and download entry (vine.grapeleafi.top) | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | page-by-page image conversion and deskew for scanned PDF / CBZ, preparing clean pages for OCR | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | self-hosted QQ bot framework (NapCatQQ + Node.js, built-in anti-risk-control) | Node.js |
-| **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | studio website (plain static, no build step) | HTML / CSS / JS |
+| **[VineTurtleStudio website](https://github.com/VineTurtle/VineTurtle.github.io)** | studio website at grapeleafi.top (plain static, no build step) | HTML / CSS / JS |
 
 > Early personal projects and experiments stay on each member's own account, for example [@VineTurtle](https://github.com/VineTurtle).
 
@@ -129,7 +129,7 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine シリーズの紹介とダウンロードページ（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | スキャン PDF / CBZ のページ画像変換と傾き補正、OCR 向けの前処理 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | セルフホスト QQ ボットフレームワーク（NapCatQQ + Node.js、リスク対策内蔵） | Node.js |
-| **[VineTurtleStudio](https://github.com/VineTurtleStudio/VineTurtleStudio)** | スタジオ公式サイト（静的のみ、ビルド不要） | HTML / CSS / JS |
+| **[藤棲亀舎公式サイト](https://github.com/VineTurtle/VineTurtle.github.io)** | スタジオ公式サイト grapeleafi.top（静的のみ、ビルド不要） | HTML / CSS / JS |
 
 > メンバーの初期の個人プロジェクトや実験的なコードは、各自のアカウントにあります（例：[@VineTurtle](https://github.com/VineTurtle)）。
 
