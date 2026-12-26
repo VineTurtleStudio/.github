@@ -4,7 +4,7 @@
 
 # 藤栖龟舍 · VineTurtleStudio
 
-**多人协作的小型工作室：桌面工具 · 静态站点 · 自动化脚本**
+**多人协作的小型工作室 · 本地优先的桌面工具、文档处理与静态站点**
 
 <a href="#-简体中文">简体中文</a> ·
 <a href="#-繁體中文">繁體中文</a> ·
@@ -36,6 +36,13 @@
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列产品介绍与下载入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 扫描件 / PDF / CBZ 逐页转图与自动扶正，为 OCR 准备页图 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本机自建 QQ 机器人框架（NapCatQQ + Node.js，内置防风控） | Node.js |
+| **[VineChat](https://github.com/VineTurtleStudio/VineChat)** | 局域网即时通讯：Go 服务端 + Vue 3 网页端 + Wails 桌面端，数据全部留在本机（私有） | Go + Vue 3 + Wails |
+| **[VineToolbox](https://github.com/VineTurtleStudio/VineToolbox)** | 离线桌面工具箱：图片、文本、编码、开发者、文件五类工具（私有） | Tauri 2 + React |
+| **[VineFolio](https://github.com/VineTurtleStudio/VineFolio)** | 把扫描书页整理成 CBZ / PDF / EPUB 的 Windows 绿色工具（私有） | Python |
+| **[VineScore+](https://github.com/VineTurtleStudio/VineScorePlus)** | 手写五线谱识别 → 校对 → 导出 MusicXML 的鸿蒙原生应用，已以「藤谱 VineScore」上架华为应用市场（私有） | HarmonyOS |
+| **[VineSinitic](https://github.com/VineTurtleStudio/VineSinitic)** | 2D 等距视角的中国古代城建模拟原型「治世」 | Godot 4 + GDScript |
+| **[FileBridge](https://github.com/VineTurtleStudio/FileBridge)** | 局域网网页文件中转：拖拽 / 整文件夹上传、分片传输与打包下载（私有） | Node.js |
+| **[VinePlan](https://github.com/VineTurtleStudio/VinePlan)** | 计划 / 待办类 Android 应用（脚手架，筹备中） | Android / Gradle |
 | **[藤栖龟舍官网](https://github.com/VineTurtle/VineTurtle.github.io)** | 工作室官网 grapeleafi.top（纯静态，无构建步骤） | HTML / CSS / JS |
 
 > 成员的早期个人项目与实验性代码仍在各自的个人账号下，例如 [@VineTurtle](https://github.com/VineTurtle)。
@@ -67,6 +74,13 @@
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine 系列產品介紹與下載入口（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | 掃描件 / PDF / CBZ 逐頁轉圖與自動扶正，為 OCR 準備頁圖 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | 本機自建 QQ 機器人框架（NapCatQQ + Node.js，內建防風控） | Node.js |
+| **[VineChat](https://github.com/VineTurtleStudio/VineChat)** | 區域網路即時通訊：Go 伺服器 + Vue 3 網頁端 + Wails 桌面端，資料全部留在本機（私有） | Go + Vue 3 + Wails |
+| **[VineToolbox](https://github.com/VineTurtleStudio/VineToolbox)** | 離線桌面工具箱：圖片、文字、編碼、開發者、檔案五類工具（私有） | Tauri 2 + React |
+| **[VineFolio](https://github.com/VineTurtleStudio/VineFolio)** | 把掃描書頁整理成 CBZ / PDF / EPUB 的 Windows 綠色工具（私有） | Python |
+| **[VineScore+](https://github.com/VineTurtleStudio/VineScorePlus)** | 手寫五線譜辨識 → 校對 → 匯出 MusicXML 的鴻蒙原生應用，已以「藤譜 VineScore」上架華為應用市場（私有） | HarmonyOS |
+| **[VineSinitic](https://github.com/VineTurtleStudio/VineSinitic)** | 2D 等距視角的中國古代城建模擬原型「治世」 | Godot 4 + GDScript |
+| **[FileBridge](https://github.com/VineTurtleStudio/FileBridge)** | 區域網路網頁檔案中轉：拖曳 / 整資料夾上傳、分片上傳與打包下載（私有） | Node.js |
+| **[VinePlan](https://github.com/VineTurtleStudio/VinePlan)** | 計畫 / 待辦類 Android 應用（腳手架，籌備中） | Android / Gradle |
 | **[藤棲龜舍官網](https://github.com/VineTurtle/VineTurtle.github.io)** | 工作室官網 grapeleafi.top（純靜態，無建置步驟） | HTML / CSS / JS |
 
 > 成員的早期個人專案與實驗性程式碼仍在各自的個人帳號下，例如 [@VineTurtle](https://github.com/VineTurtle)。
@@ -98,6 +112,13 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine product site and download entry (vine.grapeleafi.top) | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | page-by-page image conversion and deskew for scanned PDF / CBZ, preparing clean pages for OCR | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | self-hosted QQ bot framework (NapCatQQ + Node.js, built-in anti-risk-control) | Node.js |
+| **[VineChat](https://github.com/VineTurtleStudio/VineChat)** | LAN instant messaging: Go server + Vue 3 web client + Wails desktop app, all data stays local (private) | Go + Vue 3 + Wails |
+| **[VineToolbox](https://github.com/VineTurtleStudio/VineToolbox)** | offline desktop toolbox: images, text, encoding, developer and file utilities (private) | Tauri 2 + React |
+| **[VineFolio](https://github.com/VineTurtleStudio/VineFolio)** | Windows portable tool that turns scanned book pages into CBZ / PDF / EPUB (private) | Python |
+| **[VineScore+](https://github.com/VineTurtleStudio/VineScorePlus)** | HarmonyOS app that recognizes handwritten sheet music, lets you proofread and exports MusicXML; published on Huawei AppGallery as “藤谱 VineScore” (private) | HarmonyOS |
+| **[VineSinitic](https://github.com/VineTurtleStudio/VineSinitic)** | 2D isometric ancient-Chinese city-building simulation prototype | Godot 4 + GDScript |
+| **[FileBridge](https://github.com/VineTurtleStudio/FileBridge)** | LAN web file drop: drag-and-drop / whole-folder upload, chunked transfer and zipped downloads (private) | Node.js |
+| **[VinePlan](https://github.com/VineTurtleStudio/VinePlan)** | planning / to-do Android app (scaffold, in preparation) | Android / Gradle |
 | **[VineTurtleStudio website](https://github.com/VineTurtle/VineTurtle.github.io)** | studio website at grapeleafi.top (plain static, no build step) | HTML / CSS / JS |
 
 > Early personal projects and experiments stay on each member's own account, for example [@VineTurtle](https://github.com/VineTurtle).
@@ -129,6 +150,13 @@ The daily stack is **Tauri 2 + Rust + React**: small windows, fast startup, and 
 | **[VineSite](https://github.com/VineTurtleStudio/VineSite)** | Vine シリーズの紹介とダウンロードページ（vine.grapeleafi.top） | Node.js + HTML / CSS / JS |
 | **[PageDesk](https://github.com/VineTurtleStudio/PageDesk)** | スキャン PDF / CBZ のページ画像変換と傾き補正、OCR 向けの前処理 | Java |
 | **[GrapeLeafi-QQbot](https://github.com/VineTurtleStudio/GrapeLeafi-QQbot)** | セルフホスト QQ ボットフレームワーク（NapCatQQ + Node.js、リスク対策内蔵） | Node.js |
+| **[VineChat](https://github.com/VineTurtleStudio/VineChat)** | LAN 内インスタントメッセージ：Go サーバー + Vue 3 Web + Wails デスクトップ、データはすべてローカル（非公開） | Go + Vue 3 + Wails |
+| **[VineToolbox](https://github.com/VineTurtleStudio/VineToolbox)** | オフラインデスクトップツールボックス：画像・テキスト・エンコード・開発者・ファイルの 5 種類（非公開） | Tauri 2 + React |
+| **[VineFolio](https://github.com/VineTurtleStudio/VineFolio)** | スキャンした書頁を CBZ / PDF / EPUB にまとめる Windows ポータブルツール（非公開） | Python |
+| **[VineScore+](https://github.com/VineTurtleStudio/VineScorePlus)** | 手書き五線譜の認識 → 校正 → MusicXML 書き出しを行う HarmonyOS アプリ。Huawei AppGallery で「藤谱 VineScore」として公開中（非公開） | HarmonyOS |
+| **[VineSinitic](https://github.com/VineTurtleStudio/VineSinitic)** | 2D アイソメトリック視点の中国古代都市建設シミュレーション試作 | Godot 4 + GDScript |
+| **[FileBridge](https://github.com/VineTurtleStudio/FileBridge)** | LAN 内 Web ファイル中継：ドラッグ＆ドロップ / フォルダ一括アップロード、分割転送、ZIP ダウンロード（非公開） | Node.js |
+| **[VinePlan](https://github.com/VineTurtleStudio/VinePlan)** | 計画 / ToDo 系 Android アプリ（スキャフォールド、準備中） | Android / Gradle |
 | **[藤棲亀舎公式サイト](https://github.com/VineTurtle/VineTurtle.github.io)** | スタジオ公式サイト grapeleafi.top（静的のみ、ビルド不要） | HTML / CSS / JS |
 
 > メンバーの初期の個人プロジェクトや実験的なコードは、各自のアカウントにあります（例：[@VineTurtle](https://github.com/VineTurtle)）。
