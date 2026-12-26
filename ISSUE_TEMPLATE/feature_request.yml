@@ -1,0 +1,26 @@
+name: 功能建议 / Feature request
+description: 新功能、体验改进或文档补充
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      description: 先讲使用场景和现在的痛点，而不是直接跳到方案
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的做法
+      description: 你希望它怎么表现；有可选方案可以都列出来
+  - type: input
+    id: project
+    attributes:
+      label: 涉及项目
+      placeholder: 例如 VineHub / VineSite
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他补充
+      description: 参考产品、截图、相关 issue 等
